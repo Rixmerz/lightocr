@@ -1,0 +1,12 @@
+/target
+node_modules
+/npm/dist
+*.tgz
+.DS_Store
+/bench/docs
+/bench/chrome
+/bench/venv
+/npm/LICENSE-MIT
+/npm/LICENSE-APACHE
+/npm/NOTICE
+/npm/THIRD_PARTY_LICENSES.md
