@@ -38,7 +38,7 @@ void main();
 `;
 
 try {
-  const [packed] = JSON.parse(run(here, 'npm', 'pack', '--json', '--pack-destination', root));
+  const [packed] = Object.values(JSON.parse(run(here, 'npm', 'pack', '--json', '--pack-destination', root)));
   const tgz = join(root, packed.filename);
   const files = packed.files.map((file) => file.path);
   console.log(`${packed.filename}: ${(packed.size / 1e6).toFixed(2)} MB, ${(packed.unpackedSize / 1e6).toFixed(2)} MB installed`);
